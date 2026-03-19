@@ -1,0 +1,17 @@
+**/.git
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/publish
+**/node_modules
+**/*.md
+**/Docs
+**/sql
+**/.claude
+SuperCchic_CaisseNormal/
+SuperCchic_CaisseLibre/
+SuperCchic_Gestionnaire/
+SuperCchic_Tests/
+SharedAssets/
+*.pdf

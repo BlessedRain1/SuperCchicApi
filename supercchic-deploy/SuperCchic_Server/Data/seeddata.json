@@ -1,0 +1,35 @@
+{
+  "utilisateurs": [
+    { "nomComplet": "Administrateur", "codeEmploye": "admin", "motDePasse": "Admin123!", "role": "Admin" },
+    { "nomComplet": "Marie Gérant", "codeEmploye": "gerant01", "motDePasse": "Gerant123!", "role": "Gerant" },
+    { "nomComplet": "Paul Caissier", "codeEmploye": "caisse01", "motDePasse": "Caisse123!", "role": "Caissier" }
+  ],
+  "configurationMagasin": [
+    {
+      "tauxTPS": 0.05,
+      "tauxTVQ": 0.09975,
+      "nomMagasin": "SuperCchic",
+      "adresseMagasin": "123 rue Commerce, Montréal QC",
+      "cheminSauvegardePDF": null
+    }
+  ],
+  "produitsUnitaires": [
+    { "nom": "Lait 2% 1L", "departement": "Dairy", "estTaxable": true, "quantiteEnStock": 50, "categorie": "Lait", "codeUpc": "060383123456", "prixUnitaire": 4.99 },
+    { "nom": "Pain blanc", "departement": "Bakery", "estTaxable": true, "quantiteEnStock": 30, "categorie": "Pain", "codeUpc": "060383654321", "prixUnitaire": 2.99 },
+    { "nom": "Eau minérale 24x500ml", "departement": "Beverages", "estTaxable": false, "quantiteEnStock": 100, "categorie": "Eau", "codeUpc": "060383111222", "prixUnitaire": 5.49 },
+    { "nom": "Yogourt nature 500g", "departement": "Dairy", "estTaxable": true, "quantiteEnStock": 40, "categorie": "Yogourt", "codeUpc": "060383777888", "prixUnitaire": 3.29 },
+    { "nom": "Café moulu 300g", "departement": "Beverages", "estTaxable": true, "quantiteEnStock": 25, "categorie": "Café", "codeUpc": "060383333444", "prixUnitaire": 8.99 }
+  ],
+  "produitsVrac": [
+    { "nom": "Pommes (au kg)", "departement": "Produce", "estTaxable": false, "quantiteEnStock": 200, "categorie": "Fruits", "prixAuKg": 3.99, "codePLU": 4011 },
+    { "nom": "Bananes (au kg)", "departement": "Produce", "estTaxable": false, "quantiteEnStock": 150, "categorie": "Fruits", "prixAuKg": 2.49, "codePLU": 4012 },
+    { "nom": "Noix de cajou (au kg)", "departement": "Bulk", "estTaxable": true, "quantiteEnStock": 50, "categorie": "Noix", "prixAuKg": 18.99, "codePLU": 5001 },
+    { "nom": "Riz basmati (au kg)", "departement": "Bulk", "estTaxable": false, "quantiteEnStock": 80, "categorie": "Riz", "prixAuKg": 4.49, "codePLU": 5002 },
+    { "nom": "Carottes (au kg)", "departement": "Produce", "estTaxable": false, "quantiteEnStock": 100, "categorie": "Légumes", "prixAuKg": 1.99, "codePLU": 3010 }
+  ],
+  "membres": [
+    { "numeroMembre": "MC-001", "nomClient": "Alice Tremblay" },
+    { "numeroMembre": "MC-002", "nomClient": "Bob Gagnon" },
+    { "numeroMembre": "MC-003", "nomClient": "Claire Leblanc" }
+  ]
+}
